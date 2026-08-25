@@ -53,13 +53,12 @@ startwithouti(5)
 let startwithoutiji = function (n) {
     if (n === 0) return console.log("completed")
 
-    console.log(n)
+    consoleee.looog(n)
 
     startwithoutiji(n - 1)
 }
 
 startwithoutiji(5)
-
 
 
 
