@@ -64,3 +64,21 @@
 //     console.log(num * i)
 // }
 
+
+
+// fizzbuzz 3 and 5 se devide hona chahiye
+// fizz 3 se devide pe print ho
+// buzz 5 se devide ho to print
+
+let num = 100
+for(let i = 1 ; i<=num; i++){
+    if(i % 3 === 0 && i % 5 === 0){
+        console.log("FizzBuzz")
+    } else if(i % 3 === 0){
+        console.log("Fizz")
+    } else if(i % 5 === 0){
+        console.log("Buzz")
+    } else {
+        console.log(i)
+    }
+}
