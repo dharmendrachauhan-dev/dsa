@@ -70,15 +70,31 @@
 // fizz 3 se devide pe print ho
 // buzz 5 se devide ho to print
 
-let num = 100
-for(let i = 1 ; i<=num; i++){
-    if(i % 3 === 0 && i % 5 === 0){
-        console.log("FizzBuzz")
-    } else if(i % 3 === 0){
-        console.log("Fizz")
-    } else if(i % 5 === 0){
-        console.log("Buzz")
-    } else {
-        console.log(i)
-    }
-}
+// let num = 100
+// for(let i = 1 ; i<=num; i++){
+//     if(i % 3 === 0 && i % 5 === 0){
+//         console.log("FizzBuzz")
+//     } else if(i % 3 === 0){
+//         console.log("Fizz")
+//     } else if(i % 5 === 0){
+//         console.log("Buzz")
+//     } else {
+//         console.log(i)
+//     }
+// }
+
+
+
+// Operations on string
+
+// let i = str.length -1 ye first time execute hota hai
+// let str = "dharmendra"
+// let reverse = ""
+
+// for(let i = str.length - 1; i>=0; i--){
+//     console.log(str[i])
+//     reverse = reverse + str[i]
+// }
+
+
+
