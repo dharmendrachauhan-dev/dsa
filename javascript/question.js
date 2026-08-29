@@ -112,7 +112,7 @@
 
 
 let str = "javascript"
-let count = 0;
+// let count = 0;
 
 for(let i = 0 ; i <str.length ; i++){
     if(str[i] === "a" ||
@@ -121,8 +121,49 @@ for(let i = 0 ; i <str.length ; i++){
        str[i] === "o" ||
        str[i] === "u"
     ) {
-        count++
+        // count++
     }
 }
 
-console.log(count)
+// console.log(count)
+
+// let str = "dharmendra"
+let count = 0
+
+
+for(let i = 0; i < str.length; i++){
+    count++
+}
+
+
+// console.log(count)
+
+
+// let word = "gammaray"
+// let result = ""
+
+
+// for(let i = 0; i < word.length; i++){
+//    if(!result.includes(word[i])){
+//     result = result + word[i]
+//    }
+// }
+
+// console.log(result)
+
+
+// console.log() non reapeating character
+
+let firstString = "aanngnnrtt"
+
+for(let i = 0; i<firstString.length ; i++){
+    let count = 0
+    for(let k = 0; k < i; k++){
+        if(firstString[i] === firstString[k]){
+            count++
+        }
+    }
+    if(count === 1){
+        console.log(firstString[i])
+    }
+}
