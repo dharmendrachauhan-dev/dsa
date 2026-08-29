@@ -97,17 +97,32 @@
 // }
 
 
-// palindrome 
-let str = "level"
-let reverse = ""
+// // palindrome 
+// let str = "level"
+// let reverse = ""
 
 
-for(let i = str.length - 1; i>=0; i--){
-    reverse = reverse + str[i]
+// for(let i = str.length - 1; i>=0; i--){
+//     reverse = reverse + str[i]
+// }
+
+// if(str === reverse){
+//     console.log("The string is pallindrom")
+// }
+
+
+let str = "javascript"
+let count = 0;
+
+for(let i = 0 ; i <str.length ; i++){
+    if(str[i] === "a" ||
+       str[i] === "e" ||
+       str[i] === "i" ||
+       str[i] === "o" ||
+       str[i] === "u"
+    ) {
+        count++
+    }
 }
 
-if(str === reverse){
-    console.log("The string is pallindrom")
-}
-
-
+console.log(count)
