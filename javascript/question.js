@@ -208,29 +208,59 @@ for(let i = 0; i < str.length; i++){
 
 // capitalize first letter of Each World
 
-let longStr = "hallo world javascript"
+// let longStr = "hallo world javascript"
 
-let words = longStr.split(" ") //console.log(words) split bhai ne string ko array bna diya
+// let words = longStr.split(" ") //console.log(words) split bhai ne string ko array bna diya
 
-let result = ""
+// let result = ""
 
-for(let i = 0; i < words.length; i++){
-    result = result + words[i][0].toUpperCase() + words[i].slice(1) + " "
-}
+// for(let i = 0; i < words.length; i++){
+//     result = result + words[i][0].toUpperCase() + words[i].slice(1) + " "
+// }
 
-console.log(result)
-
-
-let findme = "I am javascript learner"
-let word = findme.split(' ')
-let largest =""
+// console.log(result)
 
 
-for(let i = 0; i < word.length; i++){
-    if(word[i].length > largest.length){
-        largest = word[i]
-    }
-}
+// let findme = "I am javascript learner"
+// let word = findme.split(' ')
+// let largest =""
 
-console.log(largest)
+
+// for(let i = 0; i < word.length; i++){
+//     if(word[i].length > largest.length){
+//         largest = word[i]
+//     }
+// }
+
+// console.log(largest)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
