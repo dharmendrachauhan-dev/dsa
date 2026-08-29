@@ -154,16 +154,56 @@ for(let i = 0; i < str.length; i++){
 
 // console.log() non reapeating character
 
-let firstString = "aanngnnrtt"
+// let firstString = "aanngnnrtt"
 
-for(let i = 0; i<firstString.length ; i++){
-    let count = 0
-    for(let k = 0; k < i; k++){
-        if(firstString[i] === firstString[k]){
-            count++
+// for(let i = 0; i<firstString.length ; i++){
+//     let count = 0
+//     for(let k = 0; k < i; k++){
+//         if(firstString[i] === firstString[k]){
+//             count++
+//         }
+//     }
+//     if(count === 1){
+//         console.log(firstString[i])
+//     }
+// }
+
+
+// What is ANAGRAM
+// Do strings mein same letters hone chahiye aur har letter utni hi baar hona chahiye. Order alag ho sakta hai.
+// str1= "listen"
+// str2= "silent"
+
+
+let str1 = "listen";
+let str2 = "silent";
+
+if(str1.length !== str2.length){
+    console.log(false)
+} else {
+    let isAnagram = true;
+
+    for(let i = 0; i<str1.length; i++){
+        let count1 = 0;
+        let count2 = 0;
+
+        for(let j = 0; j < str1.length; j++){
+            if(str1[i] === str1[j]){
+                count1++;
+            };
+            if(str[i] === str2[j]){
+                count2++;
+            }
+        }
+
+        if(count1 !== count2){
+            isAnagram = false;
+            break;
         }
     }
-    if(count === 1){
-        console.log(firstString[i])
-    }
+
+    console.log(isAnagram)
 }
+
+
+
